@@ -1,0 +1,11 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp/Backup files
+*.swp
+*~
+*.bak
